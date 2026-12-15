@@ -9,7 +9,7 @@ export default function Cart() {
   const { items, removeFromCart, updateQuantity, totalAmount, totalItems } = useCart();
   const navigate = useNavigate();
 
-  if (!items || items.length === 0) {
+  if (!items || items.length === 0) { 
     return (
       <main className="flex min-h-[70vh] items-center justify-center bg-[#F9FAFB] px-4 py-16">
         <div className="w-full max-w-md text-center">
